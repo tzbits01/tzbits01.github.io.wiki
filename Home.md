@@ -18,9 +18,9 @@
 9. [Leet Code](https://github.com/kamyu104/LeetCode/blob/master/python/)
 10. [Project Euler](https://github.com/nayuki/Project-Euler-solutions/blob/master/python/)
 
-append
+### append
 
-11. [Statistical Learning Theory](https://people.eecs.berkeley.edu/~jordan/courses/281A-spring14/)
+#### [Statistical Learning Theory](https://people.eecs.berkeley.edu/~jordan/courses/281A-spring14/)
 Prerequisites:
 The prerequisites for this course include previous coursework in linear algebra, multivariate calculus, and basic probability and statistics. Previous coursework in graph theory, information theory, optimization theory and statistical physics would be helpful but is not required. Students will need to be familiar with Matlab, Splus or a related matrix-oriented programming language.
 Textbook: M. I. Jordan, An Introduction to Probabilistic Graphical Models, in preparation. Copies of chapters will be made available.
@@ -29,7 +29,7 @@ Textbook: M. I. Jordan, An Introduction to Probabilistic Graphical Models, in pr
 
 <http://www.cis.upenn.edu/~mkearns/papers/barbados/jordan-tut.pdf>
 
-12. <https://people.eecs.berkeley.edu/~pabbeel/cs287-fa15/#prerequisites>
+#### <https://people.eecs.berkeley.edu/~pabbeel/cs287-fa15/#prerequisites>
 
 Reinforcement Learning:
 
@@ -39,16 +39,16 @@ Reinforcement Learning:
 
 <http://people.eecs.berkeley.edu/~pabbeel/nips-tutorial-policy-optimization-Schulman-Abbeel.pdf>
 
-13. nips2016
+#### nips2016
 Machine learning for particle physics: <https://nips.cc/Conferences/2016/Schedule?showEvent=6195>
 
 Bengio DL Book (updated) <http://www.deeplearningbook.org/>
 
 UoT <https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time>
 
-Refer in Parallel: 1 & 7 & 8
+Refer in Parallel: 1 & 8 & 9
 
-Python Exercises: 9 & 10
+Python Exercises: 10 & 11
 
 [[SICP|ref]](https://mitpress.mit.edu/sicp/full-text/book/book.html)
 
@@ -60,13 +60,13 @@ Vis for ML <http://www.r2d3.us/visual-intro-to-machine-learning-part-1/>
 
 ![](https://cdn-images-1.medium.com/max/1043/1*YVfxjMGEiCwqOKOM188zeA.png)
 
-<https://github.com/rushter/data-science-blogs>
+**<https://github.com/rushter/data-science-blogs>**
 
-<http://www.chioka.in/kaggle-competition-solutions/>
+**<http://www.chioka.in/kaggle-competition-solutions/>**
 
 \*To Continue*
 
-### Math, CS, Computational Neuroscience, Physics Scan
+#### Math, CS, Computational Neuroscience, Physics Scan
 <https://www.quantamagazine.org/20160524-mathematicians-bridge-finite-infinite-divide/>
 
 ------

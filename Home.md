@@ -64,6 +64,14 @@ Vis for ML <http://www.r2d3.us/visual-intro-to-machine-learning-part-1/>
 
 **<http://www.chioka.in/kaggle-competition-solutions/>**
 
+### Platforms and Tools
+
+<https://azure.microsoft.com/en-us/marketplace/partners/microsoft-ads/dsvm-deep-learningtoolkit/>
+
+### Blogs
+
+<http://www.jianshu.com/p/d718d1021819>
+
 \*To Continue*
 
 #### Math, CS, Computational Neuroscience, Physics Scan

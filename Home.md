@@ -39,6 +39,9 @@ Reinforcement Learning:
 
 <http://people.eecs.berkeley.edu/~pabbeel/nips-tutorial-policy-optimization-Schulman-Abbeel.pdf>
 
+
+**<http://rll.berkeley.edu/deeprlcourse/>**
+
 #### nips2016
 Machine learning for particle physics: <https://nips.cc/Conferences/2016/Schedule?showEvent=6195>
 

@@ -61,6 +61,8 @@ Vis for ML <http://www.r2d3.us/visual-intro-to-machine-learning-part-1/>
 
 <https://tryolabs.com/blog/2016/12/06/major-advancements-deep-learning-2016/>
 
+2016年AI技术发展综述 <http://media.weibo.cn/article?id=2309404058679472207906>
+
 ![](https://cdn-images-1.medium.com/max/1043/1*YVfxjMGEiCwqOKOM188zeA.png)
 
 **<https://github.com/rushter/data-science-blogs>**
@@ -80,6 +82,28 @@ Vis for ML <http://www.r2d3.us/visual-intro-to-machine-learning-part-1/>
 #### Math, CS, Computational Neuroscience, Physics Scan
 <https://www.quantamagazine.org/20160524-mathematicians-bridge-finite-infinite-divide/>
 
-------
+------------
+
+### 时空几何、量子信息张量网络、复杂系统、机器学习、神经科学：下一步的整合 http://mp.weixin.qq.com/s/TmQIlMq9Yy0xyFSfC4_wtg
+
+### 代数拓扑解析脑神经连接 http://duodaa.com/blog/index.php/archives/867/
+
+### 机器学习解码人类智能 http://mp.weixin.qq.com/s/kIsnlw_Vqi5M2zNCTviCzg
+
+### 基于生物神经元的下一代深度学习 http://mp.weixin.qq.com/s/sSrDTRnbMggQYe0J8gAlvA
+
+<https://www.reddit.com/r/MachineLearning/comments/5hwqeb/project_all_code_implementations_for_nips_2016/>
+
+<https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap>
+
+DL Architects 建议：用 Keras 进行实验和测试，然后迁移到 Caffe 中进行生产 <http://mp.weixin.qq.com/s/kPThwFyYHrHxiJaFe1djbw> & 从NNVM看2016年深度学习框架发展趋势 <http://mp.weixin.qq.com/s/N-aMqpWNClCcioNq9q5brA>
+
+### OpenAI和DeepMindLab开源，AI已经挑战了Atari、Minecraft、星际争霸(I)。(Quantum) Deep Reinforcement Learning 和 GAN 的趋势
+
+------------
+
+我们的征途是星辰大海，是统一广义相对论和量子论
+
+------------
 
 <https://github.com/tzbits01/lambda.github.io/>

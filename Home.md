@@ -31,7 +31,7 @@ Textbook: M. I. Jordan, An Introduction to Probabilistic Graphical Models, in pr
 
 #### <https://people.eecs.berkeley.edu/~pabbeel/cs287-fa15/#prerequisites>
 
-Reinforcement Learning:
+### (Deep) Reinforcement Learning:
 
 <https://webdocs.cs.ualberta.ca/~sutton/book/ebook/the-book.html>
 
@@ -39,10 +39,12 @@ Reinforcement Learning:
 
 <http://people.eecs.berkeley.edu/~pabbeel/nips-tutorial-policy-optimization-Schulman-Abbeel.pdf>
 
-
 **<http://rll.berkeley.edu/deeprlcourse/>**
 
-#### nips2016
+### nips2016
+
+<https://www.reddit.com/r/MachineLearning/comments/5hwqeb/project_all_code_implementations_for_nips_2016/>
+
 Machine learning for particle physics: <https://nips.cc/Conferences/2016/Schedule?showEvent=6195>
 
 Bengio DL Book (updated) <http://www.deeplearningbook.org/>
@@ -65,21 +67,28 @@ Vis for ML <http://www.r2d3.us/visual-intro-to-machine-learning-part-1/>
 
 ![](https://cdn-images-1.medium.com/max/1043/1*YVfxjMGEiCwqOKOM188zeA.png)
 
-**<https://github.com/rushter/data-science-blogs>**
+### Platforms and Tools
+
+**<https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap>**
 
 **<http://www.chioka.in/kaggle-competition-solutions/>**
-
-### Platforms and Tools
 
 <https://azure.microsoft.com/en-us/marketplace/partners/microsoft-ads/dsvm-deep-learningtoolkit/>
 
 ### Blogs
 
+**<https://medium.com/@karpathy/>**
+
+**<http://colah.github.io/>**
+
+<https://github.com/rushter/data-science-blogs>
+
 <http://www.jianshu.com/p/d718d1021819>
 
 \*To Continue*
 
-#### Math, CS, Computational Neuroscience, Physics Scan
+### Math, CS, Computational Neuroscience, Physics Scan
+
 <https://www.quantamagazine.org/20160524-mathematicians-bridge-finite-infinite-divide/>
 
 ------------
@@ -92,13 +101,9 @@ Vis for ML <http://www.r2d3.us/visual-intro-to-machine-learning-part-1/>
 
 ### 基于生物神经元的下一代深度学习 http://mp.weixin.qq.com/s/sSrDTRnbMggQYe0J8gAlvA
 
-<https://www.reddit.com/r/MachineLearning/comments/5hwqeb/project_all_code_implementations_for_nips_2016/>
-
-<https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap>
-
 DL Architects 建议：用 Keras 进行实验和测试，然后迁移到 Caffe 中进行生产 <http://mp.weixin.qq.com/s/kPThwFyYHrHxiJaFe1djbw> & 从NNVM看2016年深度学习框架发展趋势 <http://mp.weixin.qq.com/s/N-aMqpWNClCcioNq9q5brA>
 
-### OpenAI和DeepMindLab开源，AI已经挑战了Atari、Minecraft、星际争霸(I)。(Quantum) Deep Reinforcement Learning 和 GAN 的趋势
+### OpenAI和DeepMindLab开源，AI已经挑战了Atari、Minecraft、星际争霸(I) (Quantum) Deep Reinforcement Learning 和 GAN 的趋势
 
 ------------
 
